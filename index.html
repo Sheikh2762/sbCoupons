@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exclusive Coupons - Get Yours Now!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="card">
+            <header class="header">
+                <h1 class="title">🎟️ Exclusive Coupons</h1>
+                <p class="subtitle">Limited time offer - First come, first served!</p>
+            </header>
+            
+            <div class="coupon-section">
+                <div class="coupon-info">
+                    <div class="remaining-count">
+                        <span class="count-label">Coupons remaining:</span>
+                        <span id="remainingCount" class="count-number">25</span>
+                    </div>
+                </div>
+                
+                <button id="getCouponBtn" class="coupon-btn">
+                    <span class="btn-text">Get Your Coupon</span>
+                    <span class="btn-icon">🎫</span>
+                </button>
+                
+                <div id="messageArea" class="message-area hidden">
+                    <div class="message-content">
+                        <div id="messageText" class="message-text"></div>
+                        <div id="couponCode" class="coupon-code hidden"></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="progress-section">
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="distributedCount">0</span> of 25 coupons distributed
+                </div>
+            </div>
+            
+            <!-- Reset button (only visible with ?reset=true parameter) -->
+            <button id="resetBtn" class="reset-btn hidden">
+                Reset Demo
+            </button>
+        </div>
+        
+        <footer class="footer">
+            <p>© 2025 Coupon Distribution System</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
